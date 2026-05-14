@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Темний Дворецький — Kuroshitsuji</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#090909;
+    --panel:#131313;
+    --red:#7a0c18;
+    --gold:#c8a96b;
+    --text:#ececec;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Poppins', sans-serif;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(11, 27, 58, 0.75), rgba(0,0,0,.85)),
+    url('https://kinobaza.com.ua/titles/black-butler');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:82px;
+    font-family:'Cinzel', serif;
+    color:var(--gold);
+    letter-spacing:4px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    color:#ddd;
+}
+
+.top-buttons{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.top-buttons a{
+    text-decoration:none;
+    color:white;
+    border:2px solid var(--gold);
+    padding:14px 28px;
+    border-radius:40px;
+    transition:.3s;
+    background:rgba(255,255,255,.05);
+}
+
+.top-buttons a:hover{
+    background:var(--red);
+    transform:translateY(-4px);
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    font-size:42px;
+    margin-bottom:30px;
+    color:var(--gold);
+    font-family:'Cinzel', serif;
+}
+
+.slider{
+    overflow:hidden;
+    border-radius:20px;
+    border:2px solid var(--gold);
+}
+
+.slides{
+    display:flex;
+    width:300%;
+    animation:slide 16s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+@keyframes slide{
+    0%,25%{transform:translateX(0);}
+    35%,60%{transform:translateX(-100%);}
+    70%,100%{transform:translateX(-200%);}
+}
+
+.info-box{
+    margin-top:40px;
+    background:var(--panel);
+    padding:35px;
+    border-left:5px solid var(--gold);
+    border-radius:18px;
+    line-height:1.9;
+}
+
+.nav-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:20px;
+    margin-top:60px;
+}
+
+.nav-card{
+    background:var(--panel);
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+    border:1px solid #222;
+}
+
+.nav-card:hover{
+    transform:translateY(-7px);
+    background:var(--red);
+}
+
+.nav-card a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.content{
+    background:var(--panel);
+    margin-top:50px;
+    padding:40px;
+    border-radius:20px;
+    line-height:1.9;
+}
+
+.content h2{
+    color:var(--gold);
+    margin-bottom:20px;
+    font-family:'Cinzel', serif;
+}
+
+ul{
+    padding-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+    border-top:2px solid var(--gold);
+    background:#050505;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:48px;
+}
+
+.top-buttons{
+    flex-direction:column;
+}
+
+.slides img{
+    height:300px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+
+<h1>Темний Дворецький</h1>
+
+<p>
+Фан-сайт по аніме та манзі Kuroshitsuji — похмура атмосфера
+вікторіанського Лондона, демонічний дворецький та таємниці роду Фантомгайв.
+</p>
+
+<div class="top-buttons">
+<a href="#characters">Персонажі</a>
+<a href="#manga">Манга</a>
+<a href="#anime">Аніме</a>
+<a href="#media">Медіа</a>
+<a href="#about">Дослідити</a>
+</div>
+
+</div>
+</header>
+
+<section id="media">
+
+<h2 class="section-title">Сезони та  фільми</h2>
+
+<div class="slider">
+<div class="slides">
+
+<img src="Kuroshitsuji (2008).png">
+<img src="Black Butler II.jpg">
+<img src="Black Butler Book of the Atlantic.jpg">
+<img src="Black Butler  Kuroshitsuji 3 season.jpg">
+<img src="Black Butler Book of the Atlantic.jpg">
+<img src="Black Butler  Kuroshitsuji 4 season.jpg">
+<img src="Black Butler 5 season.jpg">
+
+</div>
+</div>
+
+<div class="info-box" id="about">
+<h2>Про сюжет</h2>
+
+<p>
+Black Butler — це не просто історія про демонів, розслідування чи містичний Лондон. За красивою готичною естетикою, елегантними костюмами та похмурими особняками ховається значно глибша історія про людську жорстокість, втрату дитинства, соціальну нерівність і помсту, яка повільно знищує людину зсередини.
+
+Події аніме розгортаються у вікторіанській Англії — епосі, яку часто уявляють як час розкоші, балів та аристократичної величі. Проте «Темний Дворецький» показує зовсім інший бік того часу: брудні вулиці Лондона, дитячу працю, голод, злочинність і жорстокий поділ суспільства на багатих та бідних. За стінами величних маєтків існує світ, де діти змушені працювати, виживати або ставати жертвами чужої жорстокості.
+
+У центрі історії — Сіель Фантомгайв, дванадцятирічний хлопчик, який занадто рано перестав бути дитиною. Після загадкової смерті батьків і пережитих катувань він укладає контракт із демоном Себастьяном Міхаелісом. В обмін на душу Сіеля демон стає його дворецьким, охоронцем і зброєю для помсти. Себастьян ідеально виконує будь-який наказ свого господаря, підтримуючи образ бездоганного аристократа, хоча насправді їх обох оточує світ насильства, брехні та смерті.
+
+Після трагедії Сіель успадковує не лише титул графа, а й величезну відповідальність. Він стає головою роду Фантомгайв та власником знаменитої фабрики іграшок і солодощів «Funtom Company». Для жителів Англії це лише успішний юний бізнесмен, чиї товари люблять діти по всій країні. Але за фасадом успішної компанії приховується справжня роль родини Фантомгайв.
+
+Протягом поколінь Фантомгайви служили короні, виконуючи справи, про які не говорять відкрито. Саме тому Сіеля називають «Псом Королеви». За наказом королеви Вікторії він розслідує серійні вбивства, змови, діяльність культів і темні справи лондонського підпілля. Йому доводиться бачити те, що не повинна бачити дитина. Попри свій вік, він поводиться як дорослий: веде переговори, керує маєтком, розкриває злочини та маніпулює людьми заради власної мети.
+
+Однією з найважливіших тем аніме є втрата дитинства. Сіель майже постійно приховує свої справжні емоції за холодною маскою графа. Його життя більше не належить йому самому — воно стало інструментом помсти. Через це серіал постійно ставить питання: чи може ненависть справді принести людині спокій?
+
+У багатьох сюжетних арках порушуються складні й важкі теми. Аніме показує насильство над дітьми, їх експлуатацію, викрадення та жорстоке ставлення до сиріт. Деякі сцени та персонажі натякають і на хижацьку поведінку дорослих щодо дітей — теми, які роблять атмосферу ще більш тривожною та реалістичною для того історичного періоду. Серіал не романтизує ці речі, а навпаки показує, наскільки жорстоким було суспільство, у якому влада й статус дозволяли приховувати будь-які злочини.
+
+Також важливою частиною історії є соціальна нерівність. Аристократи в серіалі живуть у розкоші, тоді як бідні райони Лондона сповнені голоду та відчаю. Багаті персонажі часто сприймають простих людей як ресурс або інструмент. І хоча Сіель сам є частиною цієї системи, він теж стає її жертвою.
+
+«Темний Дворецький» часто показує, що найстрашнішими монстрами є не демони, а люди. Себастьян — демон, але іноді він здається чеснішим за тих, хто називає себе порядними членами суспільства. Серіал досліджує теми моралі, лицемірства, самотності та внутрішньої порожнечі. Багато персонажів носять маски, приховуючи свої справжні почуття й травми.
+
+Попри всю похмурість, аніме зачаровує своєю атмосферою. Туманний Лондон, готичні собори, старовинні особняки, чорний гумор, вишуканий одяг і містична музика створюють унікальний стиль,
+</p>
+<h2>Жанри</h2>
+<p>
+ містика, детектив, чорна комедія, трилер.
+Перший реліз манги відбувся у 2006 році, а прем’єра аніме — у 2008.
+</p>
+</div>
+
+<div class="nav-grid">
+
+<div class="nav-card">
+<a href="#authors">📖<br>Автори</a>
+</div>
+
+<div class="nav-card">
+<a href="#characters">🧍<br>Персонажі</a>
+</div>
+
+<div class="nav-card">
+<a href="#manga">📚<br>Манга</a>
+</div>
+
+<div class="nav-card">
+<a href="#anime">🎬<br>Аніме</a>
+</div>
+
+<div class="nav-card">
+<a href="#groups">👥<br>Групи</a>
+</div>
+
+<div class="nav-card">
+<a href="#locations">🏰<br>Локації</a>
+</div>
+
+<div class="nav-card">
+<a href="#musicals">🎵<br>Мюзикли</a>
+</div>
+
+</div>
+
+<div class="content" id="authors">
+<h2>Автори та виробництво</h2>
+
+<p>
+Мангу створила Яна Тобосо.
+Публікація виходить у журналі Monthly GFantasy від видавництва Square Enix.
+Аніме адаптацію створила студія A‑1 Pictures.
+</p>
+
+<p>
+Перший розділ манги вийшов 16 вересня 2006 року.
+Прем’єра аніме відбулася 2 жовтня 2008 року.
+</p>
+</div>
+
+<div class="content" id="characters">
+<h2>Персонажі</h2>
+
+<ul>
+    <h3>Ключові протагоністи</h3>
+<li>Себастьян Мікаеліс — Демон-дворецький родини Фантомхайв. Має бездоганні манери. Виконує будь-які накази господаря. Прагне поглинути душу Сіеля.</li>
+<li>Сіель Фантомхайв — 12-річний голова шляхетного роду. Працює «ланцюговим псом» королеви Вікторії. Шукає вбивць своїх батьків. Уклав контракт із Себастьяном.</li>
+ <h3>Слуги маєтку Фантомхайв</h3>
+<li>Бардрой (Бард) — Шеф-кухар маєтку Фантомхайв. Колишній американський військовий. Постійно використовує зброю замість кухонного приладдя.</li>
+<li>Фінніан (Фінні)— Юний садівник маєтку. Має надлюдську фізичну силу. Став жертвою таємних лабораторних експериментів.</li>
+<li>Мей-Рін— Незграбна покоївка у великих окулярах. Минулого була професійним снайпером. Володіє неймовірною далекозорістю.</li>
+<li>Танака— Старий економ будинку Фантомхайв. Зазвичай п'є зелений чай. Знає багато таємниць минулого.</li>
+<li>Снейк— Заклинатель змій та колишній артист цирку. Перекладає слова своїх рептилій. Приєднався до слуг пізніше</li>
+<h3>Найближче оточення та союзники</h3>
+<li>Елізабет Мідфорд— Наречена та кузина Сіеля. Виглядає як мила дівчинка. Насправді є талановитою фехтувальницею.</li>
+<li>Гробівщик (Undertaker)— Ексцентричний директор похоронного бюро. Дає Сіелю інформацію за гарний жарт. Є легендарним колишнім Жнецем.</li>
+<li>Лау— Голова китайського мафіозного синдикату в Лондоні. Очолює британську філію торгової компанії. Допомагає Сіелю у розслідуваннях</li>
+</ul>
+</div>
+
+<div class="content" id="manga">
+<h2>Манга</h2>
+
+<p>
+Манга Kuroshitsuji має більш темну атмосферу та значно більше деталей,
+ніж аніме адаптація. Вона продовжується й сьогодні,
+відкриваючи нові таємниці світу.
+</p>
+</div>
+
+<div class="content" id="anime">
+<h2>Аніме</h2>
+
+<p>
+Аніме має декілька сезонів, OVA та фільми.
+Студія виробництва — A‑1 Pictures.
+Серіал став культовим серед фанатів темного фентезі та містики.
+</p>
+</div>
+
+<div class="content" id="groups">
+<h2>Групи та організації</h2>
+
+<p>
+У світі Kuroshitsuji важливу роль відіграють Жнеці смерті,
+королівський двір, циркова трупа Noah's Ark Circus та інші організації.
+</p>
+</div>
+
+<div class="content" id="locations">
+<h2>Локації</h2>
+
+<p>
+<h3>English:</h3>
+401 Blue House, 401 Purple House, 402 Scarlet Fox, 411 Funtom Logo, 501 Emerald Castle, 501 Wolfsschlucht, Ch109 Sphere Music Hall, Ch113 Private Room, Ch116 Layout, Ch116 Sphere Music Hall, Ch117 Facility, Ch118 Funtom Music Hall, Ch122 Gates, Ch152 Heathfield Manor 1, Ch152 Heathfield Manor 2, Ch170 Athena Sanatorium, Ch172 Ward, Ch173 Courtyard, Ch173 Rehabilitation Room, Ch186 Athena Sanatorium, Ch192 F.O.L. Orphanage, Ch218 Nectar Springs, Ch55 Campania Communications Room, Ch55 Campania Turbine Engine Room, Ch64 Campania Sinking, Ch69 Swan Gazebo, Scarlet Fox, Karnstein Hospital, Village, F.O.L. Orphanage, Green Manor, Green Lion, East End, Campania, Royal London Hospital, Swan Gazebo, Werewolf Forest, London, Nectar Springs, Phantomhive Manor, Heathfield Manor, Funeral Parlor, Athena Sanatorium, Sapphire Owl, Sphere (Variety Theater), Weston College, Phantom (Variety Theater), Violet Wolf
+
+<h3>Українською:</h3>
+401 Блакитний дім, 401 Фіолетовий дім, 402 Багряна лисиця, 411 Логотип Funtom, 501 Смарагдовий замок, 501 Вольфсшлюхт, Ch109 Сфера (музична зала), Ch113 Приватна кімната, Ch116 Планування, Ch116 Сфера (музична зала), Ch117 Об’єкт, Ch118 Музична зала Funtom, Ch122 Брама, Ch152 Помістя Гітфілд 1, Ch152 Помістя Гітфілд 2, Ch170 Санаторій «Афіна», Ch172 Палата, Ch173 Двір, Ch173 Реабілітаційна кімната, Ch186 Санаторій «Афіна», Ch192 Дитячий притулок F.O.L., Ch218 Нектарні джерела, Ch55 Кампанія: кімната зв’язку, Ch55 Кампанія: турбінна машинна, Ch64 Затоплення Кампанії, Ch69 Лебедина альтанка, Багряна лисиця, Госпіталь Карнштейн, Деревня, Дитячий притулок F.O.L., Зелений маєток, Зелений лев, Іст-Енд, Кампанія, Королівський лондонський госпіталь, Лебедина альтанка, Ліс перевертнів, Лондон, Нектарні джерела, Маєток Фантомгайв, Помістя Гітфілд, Похоронне бюро, Санаторій «Афіна», Сапфірова сова, Сфера (вар’єте), Уестонський коледж, Фантом (вар’єте), Фіолетовий вовк
+</p>
+</div>
+
+
+<div class="content" id="musicals">
+<h2>Мюзикли</h2>
+
+<p>
+За мотивами серії створено декілька японських мюзиклів:
+Musical Kuroshitsuji та The Most Beautiful DEATH in The World.
+Перший мюзикл вийшов у 2009 році.
+</p>
+</div>
+
+</section>
+
+<footer>
+<p>Темний Дворецький — фан-сайт Kuroshitsuji</p>
+</footer>
+
+</body>
+</html>
